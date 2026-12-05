@@ -1,5 +1,11 @@
 # sb122-check — California SB 122 (Jan 1, 2027) SaaS & AI Tax CLI
 
+<!-- SPLEY-HERO-START -->
+[![SB122Ready — California SB 122 Jan 1, 2027 SaaS & AI Tax Split Calculator](./docs/preview.png)](https://sb122ready.netlify.app)
+
+> **Live Calculator & $49/$149 Compliance Kit:** [sb122ready.netlify.app](https://sb122ready.netlify.app) · **Technical Deep Dive:** [California SB 122 Jan 1, 2027: Splitting Taxable SaaS/AI vs Exempt IaaS (DEV.to)](https://dev.to/spleyapp/california-sb-122-takes-effect-jan-1-2027-splitting-taxable-saas-ai-apis-from-exempt-iaas-on-2ca4) · **All 9 Live Spley Tools:** [spleyapp.github.io](https://spleyapp.github.io/)
+<!-- SPLEY-HERO-END -->
+
 Zero-dependency Node 22 CLI calculating **California SB 122** `$500,000` economic nexus, **bundled vs. separately-stated SKU invoice tax savings** (taxable SaaS/AI/downloads vs. exempt IaaS/PaaS/custom dev/video games), and exact **Stripe Product Tax Codes (`txcd_*`)**.
 
 - **Live Interactive Calculator, 15 Guides & $49/$149 Stripe Compliance Kit ZIP:** https://sb122ready.netlify.app
