@@ -1,7 +1,7 @@
 {
   "name": "sb122-check",
-  "version": "1.0.0",
-  "description": "Zero-dependency CLI calculating California SB 122 (Jan 1, 2027) $500k economic nexus, bundled-vs-split SaaS/IaaS tax savings, and Stripe txcd_* tax codes.",
+  "version": "1.1.0",
+  "description": "Zero-dependency CLI calculating California SB 122 (Jan 1, 2027) $500k economic nexus (incl. marketplace-facilitated CA revenue), bundled-vs-split SaaS/IaaS tax savings, Stripe txcd_* tax codes & pre-Jan-1 Stripe verification checklist.",
   "type": "module",
   "license": "MIT",
   "bin": {
