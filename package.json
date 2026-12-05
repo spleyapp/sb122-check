@@ -1,0 +1,32 @@
+{
+  "name": "sb122-check",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI calculating California SB 122 (Jan 1, 2027) $500k economic nexus, bundled-vs-split SaaS/IaaS tax savings, and Stripe txcd_* tax codes.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "sb122-check": "./bin/sb122-check.mjs"
+  },
+  "scripts": {
+    "start": "node bin/sb122-check.mjs --demo",
+    "test": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "california",
+    "sb122",
+    "saas-tax",
+    "stripe-tax",
+    "txcd",
+    "sales-tax",
+    "cli",
+    "merchant-of-record"
+  ],
+  "homepage": "https://sb122ready.netlify.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/spleyapp/sb122-check.git"
+  }
+}
