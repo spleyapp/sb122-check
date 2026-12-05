@@ -1,4 +1,7 @@
 #!/usr/bin/env node
+import { realpathSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+
 /**
  * sb122-check — Zero-Dependency California SB 122 (Effective Jan 1, 2027) SaaS & AI Tax CLI
  *
@@ -155,6 +158,15 @@ Interactive Calculator & $49 Stripe txcd Kit: ${LIVE_URL}`);
   console.log(`Note: ${result.disclaimer}\n`);
 }
 
-if (process.argv[1]?.endsWith("sb122-check.mjs")) {
+const isDirectRun = (() => {
+  if (!process.argv[1]) return false;
+  try {
+    return realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url));
+  } catch {
+    return /(?:^|[/\\])sb122-check(?:\.mjs)?$/.test(process.argv[1]);
+  }
+})();
+
+if (isDirectRun) {
   main();
 }
